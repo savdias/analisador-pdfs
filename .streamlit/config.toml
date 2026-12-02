@@ -1,0 +1,17 @@
+[theme]
+base = "light"
+primaryColor = "#5B369A"
+backgroundColor = "#FCFBFE"
+secondaryBackgroundColor = "#F4EFF9"
+textColor = "#262033"
+borderColor = "#DCD4E8"
+dataframeHeaderBackgroundColor = "#EEE7F7"
+baseRadius = "0.65rem"
+buttonRadius = "0.5rem"
+showWidgetBorder = true
+showSidebarBorder = true
+font = "sans-serif"
+
+[theme.sidebar]
+backgroundColor = "#F5F0FA"
+secondaryBackgroundColor = "#FFFFFF"
